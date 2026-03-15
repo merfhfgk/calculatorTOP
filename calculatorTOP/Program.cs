@@ -28,13 +28,13 @@ class Program
 
         MainAlgo calc = new MainAlgo();
         
-        Console.Write("Постфікс: ");
-        for (int i = 0; i < resultCount; i++) 
-        {
-            Console.Write(result[i] + " ");
-        }
-        Console.WriteLine();
-        
+        // Console.Write("Постфікс: ");
+        // for (int i = 0; i < resultCount; i++) 
+        // {
+        //     Console.Write(result[i] + " ");
+        // }
+        // Console.WriteLine();
+        //
         double finalResult = calc.Evaluate(result, resultCount);
         
         Console.WriteLine($"Result: {finalResult}");
